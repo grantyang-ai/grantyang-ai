@@ -17,7 +17,6 @@
 <img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white">
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white">
 <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white">
 <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black">
 <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white">
 <img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white">
