@@ -10,8 +10,6 @@
 <code><a href="https://github.com/grantyang-ai"><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/bash/bash.png"></a></code>
 <code><a href="https://github.com/grantyang-ai"><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></a></code>
 
-#### ☁️ &nbsp;Cloud & Infra
-
 <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white">
 <img src="https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white">
 <img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white">
